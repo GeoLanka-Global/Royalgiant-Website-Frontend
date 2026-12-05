@@ -22,13 +22,13 @@ export default function PublicNavbar() {
           className="flex items-center gap-3"
           onClick={() => setOpen(false)}
         >
-          <img src={logo} alt="GeoLanka Global" className="h-10 w-10" />
+          <img src={logo} alt="Royal Giant" className="h-10 w-10" />
           <span className="leading-tight">
             <strong className="block text-sm text-navy">
-              GeoLanka Global
+              Royal Giant
             </strong>
             <small className="text-[11px] uppercase tracking-[0.12em] text-text-secondary">
-              Education Consultancy · Sri Lanka
+              Education Consultancy · Georgia
             </small>
           </span>
         </Link>

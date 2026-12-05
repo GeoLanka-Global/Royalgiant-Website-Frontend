@@ -1,22 +1,13 @@
 import { Link } from "react-router-dom";
 import {
   ArrowUpRight,
+  Globe,
   Mail,
   MapPin,
   MessageCircle,
   Phone,
-  Smartphone,
 } from "lucide-react";
-
-const company = {
-  name: "GEO LANKA GLOBAL PVT LTD",
-  tagline: "Bridging Dreams, Building Futures.",
-  address: "No 177/6B Palanwatta, Pannipitiya, Kottawa, Sri Lanka",
-  email: "geolankaglobal@gmail.com",
-  mobile: "0766105169",
-  hotlines: ["0773145788", "0773144584"],
-  whatsapp: "94773145788",
-};
+import { company } from "../../data/mockData/company";
 
 export default function PublicFooter() {
   return (
@@ -24,7 +15,8 @@ export default function PublicFooter() {
       <div className="container-custom grid gap-12 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <Link to="/" className="text-lg font-semibold tracking-wide">
-            GEOLANKA GLOBAL <span className="text-gold">PVT LTD</span>
+            ROYAL GIANT INTERNATIONAL{" "}
+            <span className="text-gold">(PVT) LIMITED</span>
           </Link>
           <p className="mt-3 font-serif text-xl italic text-gold">
             {company.tagline}
@@ -73,22 +65,19 @@ export default function PublicFooter() {
               <Mail size={17} className="shrink-0 text-gold" />
               {company.email}
             </a>
-            <a className="flex gap-3" href={`tel:${company.mobile}`}>
-              <Smartphone size={17} className="shrink-0 text-gold" />
-              Mobile: {company.mobile}
-            </a>
-            <p className="flex gap-3">
+            <a className="flex gap-3" href={`tel:${company.phone}`}>
               <Phone size={17} className="shrink-0 text-gold" />
-              <span>
-                Hotline:{" "}
-                {company.hotlines.map((n, i) => (
-                  <span key={n}>
-                    {i > 0 && " | "}
-                    <a href={`tel:${n}`}>{n}</a>
-                  </span>
-                ))}
-              </span>
-            </p>
+              {company.phoneDisplay}
+            </a>
+            <a
+              className="flex gap-3"
+              href={company.website}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Globe size={17} className="shrink-0 text-gold" />
+              {company.websiteDisplay}
+            </a>
             <a
               href={`https://wa.me/${company.whatsapp}`}
               target="_blank"
