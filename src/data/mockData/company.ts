@@ -1,9 +1,14 @@
 export const company = {
-  name: "GEO LANKA GLOBAL PVT LTD",
+  name: "Royal Giant International (Pvt) Limited",
   tagline: "Bridging Dreams, Building Futures.",
-  address: "No 177/6B Palanwatta, Pannipitiya, Kottawa, Sri Lanka",
-  email: "geolankaglobal@gmail.com",
-  mobile: "0766105169",
-  hotlines: ["0773145788", "0773144584"],
-  whatsapp: "94773145788",
+  address:
+    "Basement, Entrance 01, N 41, Zakaria Paliashvili Street, Tbilisi, Georgia",
+  email: "info@royalgiant.ge",
+  phone: "+995568804290",
+  phoneDisplay: "+995 568804290",
+  website: "https://www.royalgiant.ge",
+  websiteDisplay: "www.royalgiant.ge",
+  mobile: "+995568804290",
+  hotlines: ["+995568804290"],
+  whatsapp: "995568804290",
 };
